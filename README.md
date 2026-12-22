@@ -14,6 +14,8 @@
 I build native systems around coding agents: **workbenches, skills, deterministic verification, memory, routing, and forensics.**<br>
 Each project works alone. Together, they form a closed execution loop.
 
+If one of my tools saved you an afternoon, you can buy me a coffee on [Ko-fi](https://ko-fi.com/lifcc) or [爱发电](https://ifdian.net/a/lifcc). ☕
+
 </div>
 
 ---
