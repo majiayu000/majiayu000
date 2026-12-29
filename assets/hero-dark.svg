@@ -96,7 +96,7 @@
     <text x="-34" y="119" fill="#6f8798" font-size="10" letter-spacing="2">CLOSED LOOP</text>
   </g>
 
-  <text x="57" y="281" class="magenta" font-size="10" letter-spacing="3">EXECUTION PATH / 08 ACTIVE LAYERS</text>
+  <text x="57" y="281" class="magenta" font-size="10" letter-spacing="3">EXECUTION PATH / 08 LAYERS</text>
   <path d="M68 311H1134" stroke="#00e7ff" stroke-width="1" opacity="0.32" class="wire"/>
   <g font-size="10" text-anchor="middle" letter-spacing="0.7">
     <g class="node"><rect x="38" y="294" width="126" height="34" rx="4" fill="#07131f" stroke="#1c6174"/><circle cx="53" cy="311" r="3" fill="#00e7ff"/><text x="101" y="315" fill="#aeeef4">DIRECT</text></g>
