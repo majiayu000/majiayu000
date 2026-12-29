@@ -27,7 +27,7 @@ platform, and a redacted reproduction when reporting an issue in that repository
 
 | Your task | Start here | Platform or setup |
 |:--|:--|:--|
-| Run parallel coding agents in a native workbench | [Fibo installation](https://github.com/majiayu000/fibo#install) ([fibo.page](https://fibo.page)) | macOS 14+ on Apple silicon and Intel. Windows x64 is a preview. |
+| Run parallel coding agents in a native workbench | [Fibo installation](https://github.com/majiayu000/fibo#install) ([fibo.page](https://fibo.page)) | macOS 14+ on Apple silicon and Intel. Windows x64 and Ubuntu 24.04 (amd64/arm64) are previews. |
 | Install your first coding-agent skill | [Registry code-review walkthrough](https://majiayu000.github.io/claude-skill-registry/guides/code-review.html) | Use [Spellbook](https://github.com/majiayu000/spellbook#quick-start) for workflows and [skill-checkup](https://github.com/majiayu000/skill-checkup#readme) to audit installed skills. |
 | Run an agent task with policy enforcement | [Harness single-agent quickstart](https://github.com/majiayu000/harness#quickstart-run-one-agent-task) | Docker, runtime and proxy images, and a configured provider. Fleet setup also uses PostgreSQL. |
 | Check agent changes for missing verification | [VibeGuard release install](https://github.com/majiayu000/vibeguard#install-from-a-release-archive) · [receipt](https://github.com/majiayu000/receipt#readme) | VibeGuard supports macOS, Linux and WSL. The native Windows path is experimental. |
@@ -55,7 +55,7 @@ platform, and a redacted reproduction when reporting an issue in that repository
     <td width="33%" valign="top">
       <code>WORKBENCH / 01</code>
       <h3><a href="https://github.com/majiayu000/fibo">fibo</a></h3>
-      <p>Native macOS workbench for coding agents (GPUI + libghostty): persistent daemon, live attention states, never lose a session.</p>
+      <p>Coding-agent workbench (GPUI + libghostty). Terminals keep running when the app quits. After a reboot, supported conversations can resume in their original directory.</p>
       <a href="https://github.com/majiayu000/fibo/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/majiayu000/fibo?style=flat-square&amp;label=release&amp;labelColor=0d1117&amp;color=00cce3"></a>
     </td>
     <td width="33%" valign="top">
