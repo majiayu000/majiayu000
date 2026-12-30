@@ -103,7 +103,7 @@ platform, and a redacted reproduction when reporting an issue in that repository
 | Project | Role |
 |:--|:--|
 | [`jsonrepair-rs`](https://github.com/majiayu000/jsonrepair-rs) | Repair 30+ classes of malformed JSON from LLM outputs (150k+ downloads on crates.io) |
-| [`agent-sessions`](https://github.com/majiayu000/agent-sessions) | Streaming Rust parsers with byte-offset provenance across 25+ local coding-agent formats |
+| [`agent-sessions`](https://github.com/majiayu000/agent-sessions) | Rust readers for 25+ coding-agent formats. [Source locations](https://github.com/majiayu000/agent-sessions/blob/main/docs/support.md#使用方式与完整性): JSONL byte offsets, JSON document pointers, and SQLite table/row keys. |
 | [`markitdown-rs`](https://github.com/majiayu000/markitdown-rs) | 4.5 MB Rust rewrite of `markitdown` (401/406 byte-identical, median 408× faster CLI + MCP server) |
 | [`ingot`](https://github.com/majiayu000/ingot) | Native Rust + custom Metal MoE inference engine for Apple Silicon |
 | [`rekey`](https://github.com/majiayu000/rekey) | Local Credential Authority for AI agents backed by macOS Secure Enclave |
